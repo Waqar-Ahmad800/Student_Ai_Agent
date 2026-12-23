@@ -16,6 +16,8 @@ class AiAgent:
         return "AI stands for Artificial Intelligence. It enables machines to perform tasks that normally require human intelligence."
       elif user_query== "how are you":
          return "I am doing great! Thanks for asking."
+      elif user_query== "help":
+         return "You can ask me about name, Ai or greetings."
 
       else:
         return "Sorry, I don't understand your question. Please try another question."
